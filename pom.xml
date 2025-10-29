@@ -57,6 +57,10 @@
                     <printSummary>true</printSummary>
                     <!-- Continue running tests even if some fail -->
                     <testFailureIgnore>false</testFailureIgnore>
+                    <!-- Include classes ending with Koans -->
+                    <includes>
+                        <include>**/*Koans.java</include>
+                    </includes>
                 </configuration>
             </plugin>
         </plugins>
